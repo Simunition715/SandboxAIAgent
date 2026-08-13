@@ -1,0 +1,80 @@
+.lap-table-wrap {
+  overflow-x: auto;
+  border: 1px solid var(--border);
+  border-radius: 10px;
+}
+
+.lap-table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 14px;
+  text-align: left;
+}
+
+.lap-table th,
+.lap-table td {
+  padding: 8px 12px;
+  border-bottom: 1px solid var(--border);
+  white-space: nowrap;
+}
+
+.lap-table th {
+  color: var(--text);
+  font-weight: 500;
+  font-size: 12px;
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+}
+
+.lap-table tbody tr:last-child td {
+  border-bottom: none;
+}
+
+.lap-table__select-col {
+  width: 64px;
+}
+
+.lap-table__checkbox {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  cursor: pointer;
+}
+
+.lap-table__swatch {
+  width: 10px;
+  height: 10px;
+  border-radius: 2px;
+  flex: none;
+}
+
+.lap-table__lap-num {
+  color: var(--text-h);
+  font-weight: 500;
+}
+
+.lap-table__partial {
+  color: var(--text);
+  font-weight: 400;
+  font-size: 12px;
+}
+
+.lap-table__mono {
+  font-variant-numeric: tabular-nums;
+  color: var(--text-h);
+}
+
+.lap-table__best {
+  color: #006300;
+  font-weight: 600;
+}
+
+@media (prefers-color-scheme: dark) {
+  .lap-table__best {
+    color: #0ca30c;
+  }
+}
+
+.lap-table__row--selected {
+  background: var(--accent-bg);
+}

@@ -1,0 +1,38 @@
+.drop-zone {
+  position: relative;
+  border: 1.5px dashed var(--border);
+  border-radius: 12px;
+  padding: 48px 24px;
+  text-align: center;
+  cursor: pointer;
+  transition: border-color 0.15s ease, background 0.15s ease;
+}
+
+.drop-zone:hover,
+.drop-zone--active {
+  border-color: var(--accent-border);
+  background: var(--accent-bg);
+}
+
+.drop-zone--disabled {
+  cursor: default;
+  opacity: 0.6;
+}
+
+.drop-zone__input {
+  position: absolute;
+  inset: 0;
+  opacity: 0;
+  pointer-events: none;
+}
+
+.drop-zone__title {
+  color: var(--text-h);
+  font-size: 16px;
+  margin: 0 0 6px;
+}
+
+.drop-zone__hint {
+  font-size: 13px;
+  margin: 0;
+}

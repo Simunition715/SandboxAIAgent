@@ -1,0 +1,87 @@
+#dashboard {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+  padding: 32px 24px 48px;
+  text-align: left;
+  box-sizing: border-box;
+}
+
+.dashboard-header {
+  text-align: center;
+}
+
+.dashboard-header h1 {
+  margin-bottom: 8px;
+}
+
+.dashboard-header p {
+  color: var(--text);
+}
+
+.dashboard-status {
+  color: var(--text);
+  text-align: center;
+  margin: 8px 0;
+}
+
+.dashboard-error {
+  border: 1px solid var(--accent-border);
+  background: var(--accent-bg);
+  color: var(--text-h);
+  border-radius: 8px;
+  padding: 12px 16px;
+  font-size: 14px;
+}
+
+.session-bar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  flex-wrap: wrap;
+  font-size: 14px;
+  color: var(--text);
+}
+
+.session-bar__info strong {
+  color: var(--text-h);
+}
+
+.session-bar__sep {
+  margin: 0 8px;
+  opacity: 0.5;
+}
+
+.session-bar__reset {
+  font: inherit;
+  font-size: 13px;
+  color: var(--text-h);
+  background: transparent;
+  border: 1px solid var(--border);
+  border-radius: 6px;
+  padding: 6px 12px;
+  cursor: pointer;
+}
+
+.session-bar__reset:hover {
+  border-color: var(--accent-border);
+}
+
+.chart-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(420px, 1fr));
+  gap: 20px;
+}
+
+.chart-card {
+  border: 1px solid var(--border);
+  border-radius: 10px;
+  padding: 16px;
+}
+
+.chart-card h2 {
+  font-size: 15px;
+  margin: 0 0 12px;
+}
